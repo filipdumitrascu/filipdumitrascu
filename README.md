@@ -87,4 +87,5 @@
 
 ---
 
-🔎 **Browse by group:** [bachelor](https://github.com/filipdumitrascu?tab=repositories&q=topic:bachelor) · [master](https://github.com/filipdumitrascu?tab=repositories&q=topic:master) · [personal](https://github.com/filipdumitrascu?tab=repositories&q=topic:personal) · [practice](https://github.com/filipdumitrascu?tab=repositories&q=topic:practice)
+🔎 **Browse by group:** [bachelor](https://github.com/filipdumitrascu?tab=repositories&q=topic:bachelor) · [master](https://github.com/filipdumitrascu?tab=repositories&q=topic:master) · [personal](https://github.com/filipdumitrascu?tab=repositories&q=topic:personal) · [hackathons](https://github.com/filipdumitrascu?tab=repositories&q=topic:hackathon) · [practice](https://github.com/filipdumitrascu?tab=repositories&q=topic:practice)
+
