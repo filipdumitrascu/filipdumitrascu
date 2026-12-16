@@ -1,16 +1,17 @@
-## Hi there 👋
+## Filip-Teodor Dumitrascu
+Data Science MSc student @ POLITEHNICA Bucharest
 
-<!--
-**filipdumitrascu/filipdumitrascu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Personal projects
+- [career_sweep](https://github.com/filipdumitrascu/career_sweep) - job aggregator, deployed on Vercel + Supabase
 
-Here are some ideas to get you started:
+### Master
+- [study_assistant](https://github.com/filipdumitrascu/study_assistant) - RAG vs BM25 for course Q&A, with evaluation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Bachelor
+- [city_air_quality](https://github.com/filipdumitrascu/city_air_quality) - Bachelor's thesis: cloud-native air-quality platform
+- [cool_compiler](https://github.com/filipdumitrascu/cool_compiler) - COOL-to-MIPS compiler in Java
+
+### Practice
+- [neetcode-submissions](https://github.com/filipdumitrascu/neetcode-submissions) - DSA practice
+
+Browse by group: [bachelor](https://github.com/filipdumitrascu?tab=repositories&q=topic:bachelor) | [master](https://github.com/filipdumitrascu?tab=repositories&q=topic:master) | [personal](https://github.com/filipdumitrascu?tab=repositories&q=topic:personal)
