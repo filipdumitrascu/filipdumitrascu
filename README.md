@@ -1,8 +1,8 @@
 ## Hi, I'm Filip-Teodor Dumitrascu 👋
 
-🎓 Data Science MSc student @ **National University of Science and Technology POLITEHNICA Bucharest**
-🤖 Interested in **Machine Learning**, **LLMs** and **Data Engineering**: taking models from data to production
-💻 Equally into **Software Engineering** and **Cloud**: backend services, distributed systems and low-level systems in C/C++
+- 🎓 Data Science MSc student @ **National University of Science and Technology POLITEHNICA Bucharest**
+- 🤖 Interested in **Machine Learning**, **LLMs** and **Data Engineering**: taking models from data to production
+- 💻 Equally into **Software Engineering** and **Cloud**: backend services, distributed systems and low-level systems in C/C++
 
 ---
 
