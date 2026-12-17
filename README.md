@@ -34,7 +34,8 @@
 [Systems](https://github.com/filipdumitrascu?tab=repositories&q=topic:systems) ·
 [Web](https://github.com/filipdumitrascu?tab=repositories&q=topic:web) ·
 [Networking](https://github.com/filipdumitrascu?tab=repositories&q=topic:networking) ·
-[Compilers & PL](https://github.com/filipdumitrascu?tab=repositories&q=topic:compilers) ·
+[Programming Languages](https://github.com/filipdumitrascu?tab=repositories&q=topic:programming-languages) ·
+[OOP & Design Patterns](https://github.com/filipdumitrascu?tab=repositories&q=topic:oop) ·
 [IoT & Hardware](https://github.com/filipdumitrascu?tab=repositories&q=topic:iot) ·
 [Graphics](https://github.com/filipdumitrascu?tab=repositories&q=topic:graphics)
 
