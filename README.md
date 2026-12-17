@@ -25,22 +25,27 @@
 
 ---
 
-### 🗂️ All projects
 
+### 🗂️ All projects
+ 
 **By area:**
 [ML & AI](https://github.com/filipdumitrascu?tab=repositories&q=topic:ml-ai) ·
 [Data](https://github.com/filipdumitrascu?tab=repositories&q=topic:data) ·
 [Cloud](https://github.com/filipdumitrascu?tab=repositories&q=topic:cloud) ·
+[System Design](https://github.com/filipdumitrascu?tab=repositories&q=topic:system-design) ·
 [Systems](https://github.com/filipdumitrascu?tab=repositories&q=topic:systems) ·
+[Data Structures](https://github.com/filipdumitrascu?tab=repositories&q=topic:data-structures) ·
 [Web](https://github.com/filipdumitrascu?tab=repositories&q=topic:web) ·
 [Networking](https://github.com/filipdumitrascu?tab=repositories&q=topic:networking) ·
 [Programming Languages](https://github.com/filipdumitrascu?tab=repositories&q=topic:programming-languages) ·
 [OOP & Design Patterns](https://github.com/filipdumitrascu?tab=repositories&q=topic:oop) ·
 [IoT & Hardware](https://github.com/filipdumitrascu?tab=repositories&q=topic:iot) ·
 [Graphics](https://github.com/filipdumitrascu?tab=repositories&q=topic:graphics)
-
+ 
 **By origin:**
 [Personal](https://github.com/filipdumitrascu?tab=repositories&q=topic:personal) ·
 [Master](https://github.com/filipdumitrascu?tab=repositories&q=topic:master) ·
 [Bachelor](https://github.com/filipdumitrascu?tab=repositories&q=topic:bachelor) ·
+[Hackathons](https://github.com/filipdumitrascu?tab=repositories&q=topic:hackathon) ·
 [Practice](https://github.com/filipdumitrascu?tab=repositories&q=topic:practice)
+
