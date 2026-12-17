@@ -42,5 +42,4 @@
 [Personal](https://github.com/filipdumitrascu?tab=repositories&q=topic:personal) ·
 [Master](https://github.com/filipdumitrascu?tab=repositories&q=topic:master) ·
 [Bachelor](https://github.com/filipdumitrascu?tab=repositories&q=topic:bachelor) ·
-[Hackathons](https://github.com/filipdumitrascu?tab=repositories&q=topic:hackathons) ·
 [Practice](https://github.com/filipdumitrascu?tab=repositories&q=topic:practice)
