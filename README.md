@@ -10,12 +10,9 @@
 
 **🤖 ML & AI**
 - [llm_hint_generation](https://github.com/filipdumitrascu/llm_hint_generation) - **Master's thesis:** LLM hints for competitive programming, with vs. without a concepts graph
-- [classification_of_cerebral_hemorrhages](https://github.com/filipdumitrascu/classification_of_cerebral_hemorrhages) - multi-label CNN for hemorrhage types on brain CT slices, with class weighting and 5-fold cross-validation
 
 **☁️ Cloud & Systems**
 - [city_air_quality](https://github.com/filipdumitrascu/city_air_quality) - **Bachelor's thesis:** cloud-native air-quality platform on GKE, with real-time ingestion, ML estimation and A* routing
-- [career_sweep](https://github.com/filipdumitrascu/career_sweep) - job aggregator live on a custom domain: scrapers for 20+ career sites, Postgres, Next.js on Vercel
-- [asynchronous_web_server](https://github.com/filipdumitrascu/asynchronous_web_server) - async web server in C with non-blocking, zero-copy, multiplexed I/O
 
 **🏆 Hackathon**
 - [bcr_it_challenge](https://github.com/filipdumitrascu/bcr_it_challenge) - **3rd place**, BCR IT Challenge: secure banking platform with K-means customer segmentation
